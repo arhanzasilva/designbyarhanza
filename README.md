@@ -1,0 +1,2 @@
+# Arhanza Designer
+Site estatico, sem dependencias ou backend. Abra index.html localmente. Para publicar: envie esta pasta a um repositorio GitHub, importe na Vercel, selecione Other como framework e deixe build command vazio. A raiz e a pasta de saida devem apontar para os arquivos do site. Escolha o nome do projeto conforme disponibilidade. O formulario prepara texto localmente e nao envia dados. Substitua a imagem de referencia por retrato original e adicione cases reais antes da divulgacao.
